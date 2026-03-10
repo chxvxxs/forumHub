@@ -345,11 +345,11 @@ Fluxo de segurança:
 
 ---
 
-## 👩‍💻 Autora
+## 👩‍💻 Autor
 
-Desenvolvido por **Beatriz França Gusmão**.
+Desenvolvido por **Matheus Chaves**.
 
-- GitHub: `https://github.com/devbeafg`
+- GitHub: `https://github.com/chxvxxs`
 
 ---
 
